@@ -1,0 +1,1 @@
+{"textures": {"0": "casino:item/cartel4_x100", "particle": "casino:item/cartel4_x100"}, "elements": [{"from": [0, 0, 7.83], "to": [16, 16, 7.83], "faces": {"north": {"uv": [0, 0, 16, 16], "texture": "#0"}}}], "display": {"gui": {"rotation": [20, 200, 0], "scale": [0.6, 0.6, 0.6], "translation": [0, -3, 0]}, "ground": {"scale": [0.4, 0.4, 0.4]}}}
