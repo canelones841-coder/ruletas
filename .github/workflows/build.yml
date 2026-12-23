@@ -16,4 +16,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: CasinoPlugin
-          path: CasinoPlugin/build/libs/*
+          path: /build/libs/*
